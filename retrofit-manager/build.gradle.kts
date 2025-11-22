@@ -39,7 +39,7 @@ tasks.withType<KotlinCompile> {
 }
 
 mavenPublishing {
-  publishToMavenCentral(true)
+  publishToMavenCentral()
 }
 
 dependencies {
